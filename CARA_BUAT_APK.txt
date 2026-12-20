@@ -1,0 +1,31 @@
+MONOPOLI INTERNASIONAL 3D - VERSI ANDROID (APK)
+================================================
+Proyek ini adalah aplikasi Android (WebView) yang membungkus game yang sama dengan versi Windows.
+Seluruh game ada di app/src/main/assets/index.html dan berjalan OFFLINE (tidak butuh internet).
+Syarat HP: Android 7.0 atau lebih baru, "Android System WebView"/Chrome terbaru.
+
+CARA 1 - Android Studio (paling umum)
+  1. Instal Android Studio (developer.android.com/studio).
+  2. File > Open > pilih folder proyek ini. Tunggu "Gradle sync" selesai (butuh internet
+     pertama kali; setujui unduhan Android SDK 34 bila diminta).
+  3. Menu Build > Build App Bundle(s) / APK(s) > Build APK(s).
+  4. APK ada di: app\build\outputs\apk\debug\app-debug.apk
+     (atau pilih varian "release" di Build Variants -> app\build\outputs\apk\release\app-release.apk).
+
+CARA 2 - Tanpa instal apa pun di PC (GitHub Actions, gratis)
+  1. Buat repositori GitHub baru, unggah SELURUH isi folder proyek ini (termasuk folder .github).
+  2. Buka tab Actions > "Build APK" > Run workflow (atau otomatis saat push).
+  3. Setelah hijau, unduh artifact "Monopoli-Internasional-3D-APK" -> berisi app-release.apk.
+
+CARA 3 - Command line (sudah ada JDK 17 + Android SDK + Gradle 8.7)
+  gradle assembleRelease      (hasil: app/build/outputs/apk/release/app-release.apk)
+
+MEMASANG DI HP
+  1. Salin APK ke HP (kabel/Drive/WhatsApp ke diri sendiri).
+  2. Buka file APK > izinkan "Instal dari sumber tidak dikenal" untuk aplikasi pembukanya.
+  3. Instal, lalu buka "Monopoli Internasional 3D". Layar otomatis landscape & layar penuh.
+
+KONTROL DI HP
+  Geser 1 jari = putar kamera | Cubit 2 jari = zoom | Geser 2 jari = geser kamera
+  Ketuk negara = lihat kartu | Tombol "Lempar Dadu" = dadu | Tombol Kembali = dialog keluar
+  Permainan tersimpan otomatis tiap giliran (menu awal > Lanjutkan).
